@@ -14,7 +14,7 @@ if (registeredEarly && raceAgeGroup > 18) {
 }
 
 else if (!registeredEarly && raceAgeGroup > 18) {
-  console.log(`Your race will begin ar 11:00 and your race number is: ${raceNumber}.`)
+  console.log(`Your race will begin at 11:00 and your race number is: ${raceNumber}.`)
 }
 
 else if(raceAgeGroup < 18) {
